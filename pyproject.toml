@@ -1,0 +1,20 @@
+[project]
+name = "alcohol-sales-prediction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Saranya Pal", email = "papiapal987@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.3",
+    "pandas>=3.0.1",
+]
+
+[project.scripts]
+alcohol-sales-prediction = "alcohol_sales_prediction:main"
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"
